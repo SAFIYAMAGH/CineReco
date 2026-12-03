@@ -1,0 +1,36 @@
+
+# Datasets volumineux
+data/raw/
+data/processed/
+
+# Modeles entraines
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Scala et Spark
+target/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Streaming
+checkpoint/
+checkpoints/
+
+# Fichiers sensibles
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
