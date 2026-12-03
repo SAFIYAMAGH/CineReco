@@ -34,3 +34,7 @@ checkpoints/
 
 # Logs
 *.log
+
+# Spark generated technical files
+*.crc
+_SUCCESS
