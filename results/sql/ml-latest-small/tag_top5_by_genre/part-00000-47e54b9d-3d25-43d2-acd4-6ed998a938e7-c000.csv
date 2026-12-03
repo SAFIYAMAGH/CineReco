@@ -1,0 +1,96 @@
+genre,tag_normalise,occurrences,nombre_films,rang
+Action,superhero,23,21,1
+Action,sci-fi,17,14,2
+Action,action,14,14,3
+Action,comic book,11,10,4
+Action,anime,8,8,5
+Adventure,superhero,16,14,1
+Adventure,in netflix queue,11,11,2
+Adventure,space,11,9,3
+Adventure,disney,10,9,4
+Adventure,sci-fi,10,8,5
+Animation,disney,20,19,1
+Animation,anime,12,12,2
+Animation,animation,11,11,3
+Animation,surreal,7,7,4
+Animation,pixar,6,4,5
+Children,disney,23,22,1
+Children,pixar,6,4,2
+Children,animal movie,5,5,3
+Children,christmas,5,5,4
+Children,aardman,3,3,5
+Comedy,in netflix queue,31,31,1
+Comedy,funny,19,17,2
+Comedy,comedy,17,17,3
+Comedy,dark comedy,17,14,4
+Comedy,quirky,15,15,5
+Crime,in netflix queue,15,15,1
+Crime,crime,13,13,2
+Crime,dark comedy,13,10,3
+Crime,heist,11,11,4
+Crime,mafia,11,10,5
+Documentary,in netflix queue,16,16,1
+Documentary,politics,5,5,2
+Documentary,holocaust,4,4,3
+Documentary,documentary,3,3,4
+Documentary,animal movie,2,2,5
+Drama,in netflix queue,93,93,1
+Drama,atmospheric,33,30,2
+Drama,thought-provoking,21,16,3
+Drama,religion,17,17,4
+Drama,surreal,17,15,5
+Fantasy,disney,10,10,1
+Fantasy,anime,8,8,2
+Fantasy,surreal,7,7,3
+Fantasy,magic,7,6,4
+Fantasy,christmas,6,6,5
+Film-Noir,in netflix queue,5,5,1
+Film-Noir,amnesia,2,2,2
+Film-Noir,adultery,1,1,3
+Film-Noir,anti-semitism,1,1,4
+Film-Noir,assassination,1,1,5
+Horror,stephen king,8,8,1
+Horror,ghosts,7,6,2
+Horror,atmospheric,6,6,3
+Horror,suspense,6,6,4
+Horror,zombies,6,5,5
+IMAX,sci-fi,5,4,1
+IMAX,visually appealing,5,4,2
+IMAX,thought-provoking,5,3,3
+IMAX,superhero,4,4,4
+IMAX,plot holes,3,3,5
+Musical,disney,14,13,1
+Musical,astaire and rogers,6,6,2
+Musical,in netflix queue,5,5,3
+Musical,christmas,3,3,4
+Musical,bible,2,2,5
+Mystery,twist ending,15,12,1
+Mystery,atmospheric,10,8,2
+Mystery,mindfuck,9,9,3
+Mystery,mystery,8,6,4
+Mystery,thought-provoking,8,5,5
+Romance,in netflix queue,22,22,1
+Romance,adultery,6,6,2
+Romance,astaire and rogers,6,6,3
+Romance,bittersweet,6,6,4
+Romance,quirky,6,6,5
+Sci-Fi,sci-fi,23,19,1
+Sci-Fi,time travel,16,13,2
+Sci-Fi,aliens,15,14,3
+Sci-Fi,superhero,15,14,4
+Sci-Fi,atmospheric,13,10,5
+Thriller,atmospheric,21,18,1
+Thriller,suspense,17,15,2
+Thriller,twist ending,17,13,3
+Thriller,in netflix queue,16,16,4
+Thriller,thought-provoking,15,11,5
+War,vietnam,8,8,1
+War,in netflix queue,6,6,2
+War,world war ii,6,6,3
+War,holocaust,6,4,4
+War,civil war,5,5,5
+Western,in netflix queue,3,3,1
+Western,atmospheric,2,2,2
+Western,quentin tarantino,2,2,3
+Western,samuel l. jackson,2,2,4
+Western,spaghetti western,2,2,5

@@ -1,0 +1,1476 @@
+tag_normalise,occurrences,nombre_films,nombre_utilisateurs
+in netflix queue,131,131,1
+atmospheric,41,37,10
+funny,24,22,10
+superhero,24,22,7
+surreal,24,22,6
+thought-provoking,24,19,7
+disney,23,22,3
+sci-fi,23,19,10
+quirky,22,22,5
+religion,22,22,2
+dark comedy,21,16,9
+psychology,21,19,7
+suspense,21,19,8
+twist ending,20,16,7
+visually appealing,20,18,6
+comedy,19,19,9
+crime,19,19,4
+politics,19,19,3
+music,17,15,8
+action,16,16,7
+dark,16,16,5
+high school,16,15,4
+mental illness,16,15,5
+time travel,16,13,5
+aliens,15,14,4
+mindfuck,15,15,8
+black comedy,14,13,6
+dreamlike,14,11,3
+space,14,12,6
+disturbing,13,13,6
+emotional,13,13,3
+heist,13,13,2
+holocaust,13,11,3
+journalism,13,13,1
+mafia,13,12,5
+shakespeare,13,12,2
+stephen king,13,13,2
+anime,12,12,4
+christmas,12,12,1
+classic,12,11,6
+court,12,12,1
+satire,12,12,5
+adolescence,11,11,1
+adultery,11,11,1
+animation,11,11,7
+bittersweet,11,11,2
+boxing,11,11,1
+comic book,11,10,6
+ghosts,11,10,2
+imdb top 250,11,11,4
+psychological,11,10,6
+australia,10,10,1
+cinematography,10,10,4
+drugs,10,9,6
+england,10,10,1
+india,10,10,2
+leonardo dicaprio,10,9,5
+philosophical,10,10,2
+remake,10,10,3
+robots,10,9,5
+vietnam,10,10,1
+adventure,9,9,6
+creepy,9,9,2
+hallucinatory,9,6,4
+heartwarming,9,9,1
+military,9,9,3
+murder,9,8,4
+mystery,9,7,5
+racism,9,9,1
+revenge,9,9,2
+sexuality,9,9,2
+stylized,9,9,5
+tense,9,9,4
+will ferrell,9,6,3
+world war ii,9,9,3
+animal movie,8,8,1
+bad,8,8,2
+beautiful,8,8,1
+coen brothers,8,7,4
+divorce,8,8,2
+family,8,8,2
+martial arts,8,8,2
+movie business,8,8,2
+new york,8,8,1
+police,8,8,3
+race,8,8,1
+sequel,8,8,3
+serial killer,8,8,3
+spoof,8,8,1
+violence,8,7,3
+assassination,7,7,3
+bible,7,7,2
+cerebral,7,7,1
+clever,7,7,6
+cult film,7,6,4
+dark humor,7,6,4
+death,7,7,1
+disability,7,7,1
+gritty,7,7,2
+inspirational,7,5,4
+intelligent,7,7,4
+kidnapping,7,7,3
+magic,7,6,4
+predictable,7,7,6
+prostitution,7,7,1
+quentin tarantino,7,5,4
+romance,7,7,3
+screwball,7,7,1
+social commentary,7,7,5
+witty,7,7,5
+astaire and rogers,6,6,1
+black and white,6,5,4
+business,6,6,2
+depressing,6,6,3
+dystopia,6,6,3
+fantasy,6,6,3
+future,6,6,4
+gambling,6,6,1
+gothic,6,6,3
+great soundtrack,6,5,4
+hit men,6,4,2
+men in drag,6,6,1
+nick and nora charles,6,6,1
+philosophy,6,5,3
+pixar,6,4,4
+pregnancy,6,6,2
+remade,6,6,2
+soundtrack,6,5,5
+television,6,6,1
+terrorism,6,6,4
+touching,6,6,2
+twins,6,6,1
+visually stunning,6,5,4
+wedding,6,6,2
+zombies,6,5,3
+aardman,5,5,1
+adam sandler,5,5,3
+africa,5,5,2
+al pacino,5,5,3
+alcoholism,5,5,1
+amnesia,5,5,1
+artificial intelligence,5,5,4
+baseball,5,5,1
+based on a book,5,5,5
+ben stiller,5,4,3
+biopic,5,5,1
+brad pitt,5,5,4
+civil war,5,5,1
+corruption,5,5,3
+cross dressing,5,5,1
+death penalty,5,5,1
+dickens,5,5,1
+dogs,5,5,3
+epic,5,4,4
+existentialism,5,5,1
+friendship,5,5,4
+fun,5,5,2
+good dialogue,5,4,4
+hepburn and tracy,5,5,1
+homeless,5,5,1
+horror,5,5,1
+humorous,5,5,4
+ireland,5,5,1
+jason,5,5,1
+judaism,5,5,1
+lawyers,5,5,1
+marriage,5,5,1
+organized crime,5,5,3
+paranoia,5,5,3
+poignant,5,5,1
+post apocalyptic,5,5,3
+post-apocalyptic,5,5,3
+president,5,5,1
+ryan reynolds,5,5,2
+sad,5,5,2
+samurai,5,4,2
+sarcasm,5,5,3
+space opera,5,5,2
+sports,5,5,1
+stylish,5,5,4
+swashbuckler,5,5,1
+thriller,5,5,3
+unique,5,5,3
+wizards,5,5,2
+alfred hitchcock,4,3,2
+archaeology,4,3,2
+assassin,4,3,2
+bad plot,4,4,2
+based on a tv show,4,4,1
+basketball,4,4,1
+birds,4,4,1
+blindness,4,4,1
+christian bale,4,4,3
+circus,4,4,1
+controversial,4,4,2
+crude humor,4,4,3
+demons,4,4,1
+edward norton,4,4,4
+enigmatic,4,4,1
+fatherhood,4,4,1
+feel-good,4,4,2
+food,4,4,1
+generation x,4,4,1
+heartbreaking,4,4,1
+horses,4,4,1
+hugh jackman,4,4,3
+immigrants,4,4,1
+intense,4,4,2
+interesting,4,4,4
+jane austen,4,4,1
+john grisham,4,4,1
+king arthur,4,4,1
+loneliness,4,4,2
+martin scorsese,4,4,2
+marvel,4,4,2
+melancholy,4,4,1
+memory,4,3,2
+movies,4,4,1
+moving,4,4,2
+oscar (best actress),4,4,2
+paranoid,4,3,2
+parody,4,4,4
+plot holes,4,4,2
+priest,4,4,1
+prison,4,4,1
+samuel l. jackson,4,4,3
+seth rogen,4,4,2
+show business,4,4,1
+steve carell,4,4,2
+survival,4,4,3
+tolkein,4,4,1
+tom hanks,4,4,3
+true story,4,4,3
+violent,4,4,2
+weird,4,4,2
+06 oscar nominated best movie - animation,3,3,1
+1970s,3,3,1
+alternate reality,3,3,3
+anti-semitism,3,3,1
+artistic,3,3,2
+awesome,3,3,3
+based on a true story,3,3,2
+ben affleck,3,3,2
+blind,3,3,1
+bloody,3,3,3
+books,3,3,1
+boring,3,3,3
+british comedy,3,3,3
+bruce willis,3,3,3
+brutality,3,3,3
+child abuse,3,3,1
+children,3,3,2
+christopher nolan,3,3,3
+class,3,3,1
+classic sci-fi,3,1,3
+claustrophobic,3,3,2
+clousseau,3,3,1
+cold war,3,3,1
+dance,3,3,2
+dc comics,3,3,1
+dialogue,3,3,3
+documentary,3,3,1
+drama,3,3,2
+ensemble cast,3,3,3
+evil children,3,3,1
+fantasy world,3,3,2
+football,3,3,1
+gangsters,3,3,2
+girl power,3,3,1
+golf,3,3,1
+good soundtrack,3,3,2
+great acting,3,3,1
+guns,3,3,2
+halloween,3,3,1
+highly quotable,3,3,2
+hilarious,3,3,3
+hitman,3,3,2
+hollywood,3,3,1
+insanity,3,3,2
+inspiring,3,3,2
+irreverent,3,3,2
+italy,3,3,2
+jack nicholson,3,3,1
+jake gyllenhaal,3,3,1
+japan,3,3,1
+jim carrey,3,2,3
+liam neeson,3,3,1
+love story,3,3,3
+made me cry,3,3,1
+masterpiece,3,3,2
+mathematics,3,3,2
+michael cera,3,3,1
+mockumentary,3,3,1
+motherhood,3,3,1
+multiple storylines,3,3,3
+nasa,3,3,1
+nightclub,3,3,1
+nonlinear,3,3,3
+obsession,3,3,2
+off-beat comedy,3,3,2
+orphans,3,3,1
+overrated,3,3,3
+photography,3,3,2
+psychedelic,3,3,2
+rachel weisz,3,3,1
+robert de niro,3,3,1
+robin williams,3,3,1
+rome,3,3,2
+shakespeare sort of,3,3,1
+silly,3,3,2
+slasher,3,3,1
+smart,3,3,2
+space travel,3,3,3
+spying,3,3,1
+star wars,3,2,3
+steve buscemi,3,3,2
+suspenseful,3,3,2
+sweet,3,3,2
+tarantino,3,2,3
+tennessee williams,3,3,1
+terminal illness,3,3,1
+tim burton,3,3,3
+tolkien,3,3,2
+tom hardy,3,3,2
+train,3,3,1
+transplants,3,3,1
+whimsical,3,3,2
+writing,3,3,1
+1920s,2,2,1
+1950s,2,2,1
+1980s,2,2,1
+adoption,2,2,1
+agatha christie,2,2,1
+aids,2,2,1
+alternate endings,2,2,1
+alternate universe,2,2,1
+amish,2,2,1
+anne hathaway,2,2,2
+apocalypse,2,2,2
+arnold schwarzenegger,2,2,2
+art,2,2,1
+artsy,2,2,1
+audience intelligence underestimated,2,2,1
+babies,2,2,1
+bad acting,2,2,2
+bad script,2,2,2
+bad writing,2,2,1
+ballet,2,2,1
+batman,2,2,1
+beautiful scenery,2,2,2
+big budget,2,2,2
+bleak,2,2,1
+brainwashing,2,2,1
+bromance,2,2,2
+brutal,2,2,1
+butler,2,2,1
+c.s. lewis,2,2,1
+cambodia,2,2,2
+cancer,2,2,1
+capote,2,2,1
+character study,2,2,1
+characters,2,2,2
+charlize theron,2,2,1
+chess,2,2,1
+chick flick,2,2,2
+china,2,2,1
+chris evans,2,2,1
+christina ricci,2,2,1
+christoph waltz,2,2,2
+christopher lloyd,2,2,1
+claymation,2,2,2
+college,2,2,1
+coma,2,2,1
+complicated,2,2,2
+confrontational,2,2,1
+conspiracy theory,2,2,2
+courtroom drama,2,2,2
+cult,2,2,2
+cult classic,2,2,1
+cyberpunk,2,2,2
+cynical,2,2,2
+dark hero,2,2,1
+darth vader,2,2,1
+dating,2,2,1
+depression,2,2,2
+dinosaurs,2,2,1
+doctors,2,2,1
+downbeat,2,2,1
+drug abuse,2,2,1
+e.m. forster,2,2,1
+edith wharton,2,2,1
+eerie,2,2,2
+espionage,2,2,2
+europe,2,2,1
+factory,2,2,1
+fairy tales,2,2,1
+fbi,2,2,2
+figure skating,2,2,1
+fish,2,2,1
+france,2,2,1
+freaks,2,2,1
+fugitive,2,2,1
+futuristic,2,2,2
+gangs,2,2,1
+gangster,2,2,2
+george bernard shaw,2,2,1
+goofy,2,2,1
+graham greene,2,2,1
+graphic design,2,1,2
+great dialogue,2,2,1
+great ending,2,2,2
+great performances,2,2,2
+hannibal lecter,2,2,1
+harsh,2,2,1
+helena bonham carter,2,2,2
+hemingway,2,2,1
+henry james,2,2,1
+heroic bloodshed,2,2,1
+heroin,2,2,2
+heroine in tight suit,2,2,1
+humor,2,2,2
+humour,2,2,2
+imagination,2,2,1
+indiana jones,2,1,2
+intellectual,2,2,2
+ironic,2,2,2
+island,2,2,1
+james franco,2,2,1
+james stewart,2,2,1
+jared leto,2,2,2
+jazz,2,2,2
+jean reno,2,1,2
+jeff bridges,2,2,2
+jessica alba,2,2,1
+jude law,2,2,2
+keanu reeves,2,2,1
+l.a.,2,2,1
+last man on earth,2,2,1
+lawyer,2,2,1
+long shots,2,2,2
+love,2,2,1
+luke skywalker,2,2,1
+lyrical,2,2,1
+m. night shyamalan,2,2,1
+mark ruffalo,2,2,2
+marx brothers,2,2,1
+meditative,2,2,2
+mel gibson,2,2,2
+mental hospital,2,2,2
+michael bay,2,2,1
+missionary,2,2,1
+moody,2,2,1
+moon,2,2,1
+morality,2,2,2
+morgan freeman,2,2,2
+music business,2,2,1
+myth,2,2,1
+narrated,2,2,2
+nazis,2,2,1
+neo-noir,2,2,2
+new york city,2,2,2
+nick hornby,2,2,1
+non-linear,2,1,2
+not available from netflix,2,2,1
+not seen,2,2,1
+notable soundtrack,2,2,2
+nudity (full frontal),2,2,2
+offensive,2,2,2
+olympics,2,2,1
+original,2,2,2
+original plot,2,2,2
+paul giamatti,2,2,1
+paul rudd,2,2,2
+personals ads,2,2,1
+peter pan,2,2,1
+plot twist,2,2,1
+poetic,2,2,2
+pow,2,2,1
+powerful ending,2,2,2
+psychiatrist,2,2,1
+psychological thriller,2,2,2
+psychopaths,2,2,1
+quotable,2,2,2
+radio,2,2,1
+rape,2,2,2
+rasicm,2,2,1
+ray bradbury,2,2,1
+reciprocal spectator,2,2,1
+reflective,2,2,1
+retro,2,2,2
+reunion,2,2,1
+ridiculous,2,2,2
+rob zombie,2,2,1
+robert downey jr.,2,2,1
+rogers and hammerstein,2,2,1
+romantic,2,2,1
+satirical,2,2,1
+scandal,2,2,1
+scary,2,2,1
+schizophrenia,2,2,2
+school,2,2,1
+scifi cult,2,1,2
+seann william scott,2,2,2
+secret society,2,2,1
+seen more than once,2,2,2
+sentimental,2,2,2
+sexy female scientist,2,2,1
+shark,2,2,1
+slick,2,2,1
+sniper,2,2,2
+south america,2,2,1
+space action,2,1,2
+spaghetti western,2,2,1
+stanley kubrick,2,2,2
+star trek,2,2,2
+steven spielberg,2,2,2
+studio ghibli,2,2,2
+stupid ending,2,2,1
+submarine,2,2,1
+surfing,2,2,2
+surrealism,2,2,1
+symbolism,2,2,1
+tear jerker,2,2,1
+teen,2,2,1
+theater,2,2,1
+time-travel,2,1,2
+tom clancy,2,2,1
+too long,2,2,2
+tragic,2,2,1
+trains,2,2,1
+treasure hunt,2,2,2
+trippy,2,2,1
+tv,2,2,1
+twist,2,2,2
+twists & turns,2,2,2
+unconventional,2,2,1
+understated,2,2,1
+union,2,2,1
+vampire,2,2,2
+vampires,2,2,1
+very funny,2,2,2
+violence in america,2,2,1
+virginity,2,2,2
+wall street,2,2,1
+war,2,2,2
+weddings,2,2,1
+western,2,2,1
+white guilt,2,2,2
+widows/widowers,2,2,2
+will smith,2,2,1
+"\"\"\"artsy\"\"\"",1,1,1
+1900s,1,1,1
+1960s,1,1,1
+1990s,1,1,1
+2001-like,1,1,1
+2d animation,1,1,1
+70mm,1,1,1
+80's,1,1,1
+a clever chef rat,1,1,1
+a dingo ate my baby,1,1,1
+abortion,1,1,1
+absorbing,1,1,1
+abstract,1,1,1
+academy award (best supporting actress),1,1,1
+accident,1,1,1
+achronological,1,1,1
+acting,1,1,1
+action choreography,1,1,1
+action packed,1,1,1
+addiction,1,1,1
+adorable,1,1,1
+adrien brody,1,1,1
+adult humor,1,1,1
+afghanistan,1,1,1
+aggressive,1,1,1
+aging,1,1,1
+alan rickman,1,1,1
+alcatraz,1,1,1
+alicia vikander,1,1,1
+allegorical,1,1,1
+alone in the world,1,1,1
+alter ego,1,1,1
+amazing,1,1,1
+amazing artwork,1,1,1
+amazing cinematography,1,1,1
+amazing dialogues,1,1,1
+american idolatry,1,1,1
+american indians,1,1,1
+american propaganda,1,1,1
+amtrak,1,1,1
+amy adams,1,1,1
+ancient rome,1,1,1
+andrew lloyd weber,1,1,1
+android(s)/cyborg(s),1,1,1
+androids,1,1,1
+andy garcia,1,1,1
+andy kaufman,1,1,1
+andy samberg,1,1,1
+angelina jolie,1,1,1
+anger,1,1,1
+anne boleyn,1,1,1
+annoying,1,1,1
+anthology,1,1,1
+anthony hopkins,1,1,1
+anti-intellectual,1,1,1
+anti-war,1,1,1
+apes,1,1,1
+aquarium,1,1,1
+ark of the covenant,1,1,1
+art house,1,1,1
+arthouse,1,1,1
+arthur c. clarke,1,1,1
+arthur miller,1,1,1
+as byatt,1,1,1
+assassin-in-training (scene),1,1,1
+assassins,1,1,1
+asylum,1,1,1
+atomic bomb,1,1,1
+audrey tautou,1,1,1
+austere,1,1,1
+autism,1,1,1
+avant-garde romantic comedy,1,1,1
+aviation,1,1,1
+awkward,1,1,1
+awkward romance,1,1,1
+backwards. memory,1,1,1
+bad ass,1,1,1
+bad dialogue,1,1,1
+bad humor,1,1,1
+bad jokes,1,1,1
+bad language,1,1,1
+bad music,1,1,1
+bad science,1,1,1
+bad story,1,1,1
+bad-ass,1,1,1
+ballroom dance,1,1,1
+bank,1,1,1
+based on a play,1,1,1
+bears,1,1,1
+beat poetry,1,1,1
+beatles,1,1,1
+beautiful cinematography,1,1,1
+beautiful visuals,1,1,1
+beautifully filmed,1,1,1
+bechdel test:fail,1,1,1
+beethoven,1,1,1
+ben kingsley,1,1,1
+best comedy,1,1,1
+best picture,1,1,1
+bette davis,1,1,1
+biblical references,1,1,1
+big boys with guns,1,1,1
+big brothers,1,1,1
+big corporations,1,1,1
+big name actors,1,1,1
+big top,1,1,1
+big wave,1,1,1
+biking,1,1,1
+bill murray,1,1,1
+biography,1,1,1
+bizarre,1,1,1
+bizzare,1,1,1
+black hole,1,1,1
+black humor,1,1,1
+black humour,1,1,1
+black-and-white,1,1,1
+blood,1,1,1
+blood splatters,1,1,1
+bluegrass,1,1,1
+boksdrama,1,1,1
+bombs,1,1,1
+borg,1,1,1
+boston,1,1,1
+bowling,1,1,1
+boxing story,1,1,1
+brilliant,1,1,1
+british,1,1,1
+british gangster,1,1,1
+britpop,1,1,1
+brittany murphy,1,1,1
+broadway,1,1,1
+bromantic,1,1,1
+brooch,1,1,1
+brothers,1,1,1
+bubba gump shrimp,1,1,1
+bugs bunny,1,1,1
+building a family,1,1,1
+bus,1,1,1
+busniess,1,1,1
+california,1,1,1
+camels,1,1,1
+cameo:whoopi goldberg,1,1,1
+camp,1,1,1
+canada,1,1,1
+capone,1,1,1
+captain america,1,1,1
+captain kirk,1,1,1
+captain nemo,1,1,1
+carnival,1,1,1
+cartoon,1,1,1
+casey affleck,1,1,1
+casino,1,1,1
+casual violence,1,1,1
+cate blanchett,1,1,1
+cattle drive,1,1,1
+celebrity fetishism,1,1,1
+cgi,1,1,1
+challenging,1,1,1
+character development,1,1,1
+charles dickens,1,1,1
+charlotte bronte,1,1,1
+cheating,1,1,1
+cheeky,1,1,1
+cheesy,1,1,1
+childish naivity,1,1,1
+chile,1,1,1
+chilly,1,1,1
+chris klein,1,1,1
+chuck palahniuk,1,1,1
+cia,1,1,1
+city politics,1,1,1
+claims to be true,1,1,1
+classic movie,1,1,1
+cliche characters,1,1,1
+clock,1,1,1
+coen bros,1,1,1
+coke,1,1,1
+cold,1,1,1
+cole porter,1,1,1
+colin farrell,1,1,1
+colorful,1,1,1
+colourful,1,1,1
+comics,1,1,1
+computer,1,1,1
+computer animation,1,1,1
+computers,1,1,1
+con artists,1,1,1
+con men,1,1,1
+conan,1,1,1
+confusing,1,1,1
+confusing ending,1,1,1
+conspiracy,1,1,1
+consumerism,1,1,1
+contemplative,1,1,1
+convent,1,1,1
+conversation,1,1,1
+cool,1,1,1
+cool style,1,1,1
+costume drama,1,1,1
+coulda been a contender,1,1,1
+crappy sequel,1,1,1
+crazy,1,1,1
+creative,1,1,1
+creativity,1,1,1
+creature feature,1,1,1
+crime scene scrubbing,1,1,1
+crucifixion,1,1,1
+cruel characters,1,1,1
+cryptic,1,1,1
+dan aykroyd,1,1,1
+dance marathon,1,1,1
+dancing,1,1,1
+daniel craig,1,1,1
+daniel radcliffe,1,1,1
+dark fairy tale,1,1,1
+david bowie,1,1,1
+david fincher,1,1,1
+david thewlis,1,1,1
+day and hudson,1,1,1
+dc,1,1,1
+dead wife,1,1,1
+deadpan,1,1,1
+deaf,1,1,1
+deafness,1,1,1
+deep throat,1,1,1
+denzel washington,1,1,1
+diabetes,1,1,1
+different,1,1,1
+diner,1,1,1
+dinosaur,1,1,1
+directorial debut,1,1,1
+disappointing,1,1,1
+disaster,1,1,1
+disjointed timeline,1,1,1
+disney animated feature,1,1,1
+doc ock,1,1,1
+dodie smith,1,1,1
+doll,1,1,1
+domestic violence,1,1,1
+donkey,1,1,1
+dorothy,1,1,1
+double life,1,1,1
+dr. seuss,1,1,1
+dr. strange,1,1,1
+dreams,1,1,1
+dreamy,1,1,1
+drug overdose,1,1,1
+drugs & music,1,1,1
+dull,1,1,1
+dumas,1,1,1
+dumb,1,1,1
+dumpster diving,1,1,1
+dust bowl,1,1,1
+dwayne johnson,1,1,1
+e-mail,1,1,1
+e. m. forster,1,1,1
+earnest,1,1,1
+easygoing,1,1,1
+eccentric,1,1,1
+economics,1,1,1
+ed harris,1,1,1
+einstein,1,1,1
+elegant,1,1,1
+elegiac,1,1,1
+embarassing scenes,1,1,1
+emilia clarke,1,1,1
+emma,1,1,1
+emma stone,1,1,1
+emma thompson,1,1,1
+empire state building,1,1,1
+end of the world,1,1,1
+ending,1,1,1
+engrossing adventure,1,1,1
+enjoyable,1,1,1
+enterprise,1,1,1
+entertaining,1,1,1
+entirely dialogue,1,1,1
+episodic,1,1,1
+eric bana,1,1,1
+ethics,1,1,1
+eugene o'neill,1,1,1
+eva green,1,1,1
+everything you want is here,1,1,1
+evolution,1,1,1
+ewan mcgregor,1,1,1
+ex-con,1,1,1
+exciting,1,1,1
+existential,1,1,1
+exquisite plotting.,1,1,1
+faerie tale,1,1,1
+fairy tale,1,1,1
+falling,1,1,1
+families,1,1,1
+far fetched,1,1,1
+fast paced,1,1,1
+fast-paced,1,1,1
+fast-paced dialogue,1,1,1
+fatalistic,1,1,1
+father-son relationship,1,1,1
+favelas,1,1,1
+ferris wheel,1,1,1
+fighting,1,1,1
+fighting the system,1,1,1
+film history,1,1,1
+film noir,1,1,1
+film-noir,1,1,1
+financial crisis,1,1,1
+firefly,1,1,1
+first was much better,1,1,1
+flood,1,1,1
+for katie,1,1,1
+foul language,1,1,1
+franchise,1,1,1
+francis ford coppola,1,1,1
+free speech,1,1,1
+free to download,1,1,1
+freedom,1,1,1
+freedom of expression,1,1,1
+french,1,1,1
+fucked up,1,1,1
+fun family movie,1,1,1
+gal gadot,1,1,1
+game,1,1,1
+gary oldman,1,1,1
+geeky,1,1,1
+general motors,1,1,1
+genius,1,1,1
+genocide,1,1,1
+gentle,1,1,1
+george clooney,1,1,1
+george lucas,1,1,1
+ghost,1,1,1
+gintama,1,1,1
+give me back my son!,1,1,1
+gold,1,1,1
+golden watch,1,1,1
+golfing,1,1,1
+good,1,1,1
+good and evil,1,1,1
+good cinematography,1,1,1
+good music,1,1,1
+good writing,1,1,1
+gore,1,1,1
+goretastic,1,1,1
+governess,1,1,1
+grace,1,1,1
+great cinematography,1,1,1
+great humor,1,1,1
+great movie,1,1,1
+great screenplay,1,1,1
+great villain,1,1,1
+great visuals,1,1,1
+grim,1,1,1
+gruesome,1,1,1
+guardians of the galaxy,1,1,1
+gulf war,1,1,1
+gun fu,1,1,1
+gun tactics,1,1,1
+gun-fu,1,1,1
+gunfight,1,1,1
+hal,1,1,1
+halle berry,1,1,1
+hammett,1,1,1
+hannibal lector,1,1,1
+happpiness,1,1,1
+happy ending,1,1,1
+harley quinn,1,1,1
+harley quinn's ass,1,1,1
+harper lee,1,1,1
+harrison ford,1,1,1
+harry potter,1,1,1
+harvey keitel,1,1,1
+haunting,1,1,1
+hawkeye,1,1,1
+hayao miyazaki,1,1,1
+hearst,1,1,1
+heavy metal,1,1,1
+henry darger,1,1,1
+high fantasy,1,1,1
+highschool,1,1,1
+hilary swank,1,1,1
+hip hop,1,1,1
+hippies,1,1,1
+historical,1,1,1
+history,1,1,1
+holy grail,1,1,1
+homosexuality,1,1,1
+hope,1,1,1
+horrible acting,1,1,1
+horrible directing,1,1,1
+horrid characterisation,1,1,1
+hostage,1,1,1
+hot actress,1,1,1
+hotel,1,1,1
+housekeeper,1,1,1
+howard hughes,1,1,1
+huey long,1,1,1
+hula hoop,1,1,1
+human rights,1,1,1
+humane,1,1,1
+hungary,1,1,1
+i am your father,1,1,1
+i see dead people,1,1,1
+ichabod crane,1,1,1
+iconic,1,1,1
+illusions,1,1,1
+imaginary friend,1,1,1
+imaginative,1,1,1
+immigration,1,1,1
+immortality,1,1,1
+in your eyes,1,1,1
+incest,1,1,1
+independent,1,1,1
+independent film,1,1,1
+indie record label,1,1,1
+individualism,1,1,1
+indonesia,1,1,1
+infertility,1,1,1
+inhumane,1,1,1
+inigo montoya,1,1,1
+innovative,1,1,1
+insane,1,1,1
+insightful,1,1,1
+insomnia,1,1,1
+insurance,1,1,1
+intelligent sci-fi,1,1,1
+interesting characters,1,1,1
+interesting scenario,1,1,1
+interracial marriage,1,1,1
+interracial romance,1,1,1
+intertwining storylines,1,1,1
+interwoven storylines,1,1,1
+intimate,1,1,1
+introspection,1,1,1
+investor corruption,1,1,1
+invisibility,1,1,1
+irony,1,1,1
+istanbul,1,1,1
+it was melodramatic and kind of dumb,1,1,1
+jackie chan,1,1,1
+jaime pressly,1,1,1
+james cameron,1,1,1
+james fennimore cooper,1,1,1
+jason biggs,1,1,1
+jason segel,1,1,1
+jay and silent bob,1,1,1
+jean grey,1,1,1
+jekyll and hyde,1,1,1
+jennifer connelly,1,1,1
+jennifer lawrence,1,1,1
+jesse eisenberg,1,1,1
+jesse ventura,1,1,1
+jim morrison,1,1,1
+john cusack,1,1,1
+john goodman,1,1,1
+john malkovich,1,1,1
+john travolta,1,1,1
+johnny cash,1,1,1
+johnny depp,1,1,1
+joker,1,1,1
+jon hamm,1,1,1
+josh brolin,1,1,1
+joss whedon,1,1,1
+julianne moore,1,1,1
+juliette lewis,1,1,1
+jungle,1,1,1
+justice,1,1,1
+justin timberlake,1,1,1
+katzanzakis,1,1,1
+kevin costner,1,1,1
+kevin smith,1,1,1
+kevin spacey,1,1,1
+kids,1,1,1
+killer,1,1,1
+killer-as-protagonist,1,1,1
+klingons,1,1,1
+knights,1,1,1
+kung fu,1,1,1
+kurt russell,1,1,1
+lack of development,1,1,1
+lack of plot,1,1,1
+lack of story,1,1,1
+large cast,1,1,1
+las vegas,1,1,1
+lawn mower,1,1,1
+leonardo dicarpio,1,1,1
+leopard,1,1,1
+lesbian,1,1,1
+lesbian subtext,1,1,1
+lies,1,1,1
+lieutenant dan,1,1,1
+lion,1,1,1
+lions,1,1,1
+live action/animation,1,1,1
+lloyd dobbler,1,1,1
+lolita theme,1,1,1
+lonesome polecat,1,1,1
+long takes,1,1,1
+longing,1,1,1
+lord of the rings,1,1,1
+loretta lynn,1,1,1
+los angeles,1,1,1
+lou gehrig,1,1,1
+louisa may alcott,1,1,1
+lovely,1,1,1
+luc besson,1,1,1
+macaulay culkin,1,1,1
+macbeth,1,1,1
+macho,1,1,1
+mad scientist,1,1,1
+maggie gyllenhaal,1,1,1
+magic board game,1,1,1
+magneto,1,1,1
+male nudity,1,1,1
+margot robbie,1,1,1
+marijuana,1,1,1
+marion cotillard,1,1,1
+mark wahlberg,1,1,1
+masculinity,1,1,1
+matchmaker,1,1,1
+matrix,1,1,1
+matt damon,1,1,1
+may-december romance,1,1,1
+mccarthy hearings,1,1,1
+mcdonalds,1,1,1
+mcu,1,1,1
+meaningless violence,1,1,1
+mecha,1,1,1
+mediacentralism,1,1,1
+medieval,1,1,1
+melancholic,1,1,1
+memory loss,1,1,1
+menacing,1,1,1
+mermaid,1,1,1
+meryl streep,1,1,1
+metaphorical,1,1,1
+mexico,1,1,1
+mice,1,1,1
+michael crichton,1,1,1
+michigan,1,1,1
+middle east,1,1,1
+mila kunis,1,1,1
+milkshake,1,1,1
+mind-bending,1,1,1
+mind-blowing,1,1,1
+mindless one liners,1,1,1
+mining,1,1,1
+mirrors,1,1,1
+missing children,1,1,1
+mma,1,1,1
+mobster,1,1,1
+mobsters,1,1,1
+modern fantasy,1,1,1
+modern war,1,1,1
+moldy,1,1,1
+money,1,1,1
+monologue,1,1,1
+monty python,1,1,1
+morrow,1,1,1
+moses,1,1,1
+motherfucker,1,1,1
+motivational,1,1,1
+mount rushmore,1,1,1
+mountain climbing,1,1,1
+movies about movies,1,1,1
+mozart,1,1,1
+mrs. dewinter,1,1,1
+multiple personalities,1,1,1
+multiple roles,1,1,1
+multiple short stories,1,1,1
+multiple stories,1,1,1
+muppets,1,1,1
+music industry,1,1,1
+mythology,1,1,1
+nabokov,1,1,1
+nanny,1,1,1
+narnia,1,1,1
+narrative pisstake,1,1,1
+natalie portman,1,1,1
+nathan fillion,1,1,1
+native americans,1,1,1
+navy,1,1,1
+needed more autobots,1,1,1
+neil patrick harris,1,1,1
+nerd,1,1,1
+nerds,1,1,1
+new composer,1,1,1
+new society,1,1,1
+nicolas cage,1,1,1
+nightmare,1,1,1
+ninotchka remake,1,1,1
+no dialogue,1,1,1
+no dvd at netflix,1,1,1
+nocturnal,1,1,1
+noir,1,1,1
+non-linear timeline,1,1,1
+nonlinear narrative,1,1,1
+nonlinear storyline,1,1,1
+nonlinear timeline,1,1,1
+nonsense,1,1,1
+norman bates,1,1,1
+nostalgia,1,1,1
+not funny,1,1,1
+not linear,1,1,1
+notable nudity,1,1,1
+nuclear disaster,1,1,1
+nuclear war,1,1,1
+nudity (topless),1,1,1
+nun,1,1,1
+nuns,1,1,1
+ocean,1,1,1
+ogres,1,1,1
+oil,1,1,1
+old,1,1,1
+oldie but goodie,1,1,1
+oninous,1,1,1
+opera,1,1,1
+organised crime,1,1,1
+orlando bloom,1,1,1
+oscar (best cinematography),1,1,1
+oscar (best effects - visual effects),1,1,1
+oscar (best music - original score),1,1,1
+oscar (best supporting actress),1,1,1
+oscar wilde,1,1,1
+othello,1,1,1
+out of order,1,1,1
+overcomplicated,1,1,1
+pageant,1,1,1
+painter,1,1,1
+palahnuik,1,1,1
+palme d'or,1,1,1
+parenthood,1,1,1
+paris,1,1,1
+parrots,1,1,1
+passion,1,1,1
+peace corp,1,1,1
+pearl s buck,1,1,1
+pee wee herman,1,1,1
+peta wilson,1,1,1
+philip k. dick,1,1,1
+philip seymour hoffman,1,1,1
+philosophical issues,1,1,1
+philosopical,1,1,1
+photographer,1,1,1
+pigs,1,1,1
+pizza beer,1,1,1
+planes,1,1,1
+plastic surgery,1,1,1
+police corruption,1,1,1
+political commentary,1,1,1
+political right versus left,1,1,1
+pool,1,1,1
+poor dialogue,1,1,1
+poor plot development,1,1,1
+poor story,1,1,1
+poorly paced,1,1,1
+pop culture references,1,1,1
+post-college,1,1,1
+postmodern,1,1,1
+preacher,1,1,1
+predictible plot,1,1,1
+prejudice,1,1,1
+prequel,1,1,1
+prince,1,1,1
+procedural,1,1,1
+prodigies,1,1,1
+prom,1,1,1
+ptsd,1,1,1
+pudding,1,1,1
+pulp,1,1,1
+purity of essence,1,1,1
+purposefulness,1,1,1
+quakers,1,1,1
+queen victoria,1,1,1
+quick cuts,1,1,1
+quirky romantic,1,1,1
+r language,1,1,1
+r:disturbing violent content including rape,1,1,1
+r:disturbing violent images,1,1,1
+r:graphic sexuality,1,1,1
+r:some violence,1,1,1
+r:strong bloody violence,1,1,1
+r:strong language,1,1,1
+r:sustained strong stylized violence,1,1,1
+r:violence,1,1,1
+rabbi,1,1,1
+rachel mcadams,1,1,1
+ralph fiennes,1,1,1
+random,1,1,1
+ransom,1,1,1
+rap,1,1,1
+real estate,1,1,1
+realistic,1,1,1
+reality tv,1,1,1
+really bad,1,1,1
+rebellion,1,1,1
+recap,1,1,1
+relaxing,1,1,1
+remaster,1,1,1
+remix culture,1,1,1
+renee zellweger,1,1,1
+representation of children,1,1,1
+restaurant,1,1,1
+revolution,1,1,1
+revolutionary,1,1,1
+rich guy - poor girl,1,1,1
+rita hayworth can dance!,1,1,1
+river,1,1,1
+road trip,1,1,1
+roald dahl,1,1,1
+robbery,1,1,1
+robert ludlum,1,1,1
+robert penn warren,1,1,1
+robots and androids,1,1,1
+roger avary,1,1,1
+rogue,1,1,1
+rolling stone,1,1,1
+romans,1,1,1
+romantic comedy,1,1,1
+rosebud,1,1,1
+royal with cheese,1,1,1
+royalty,1,1,1
+rug,1,1,1
+russell crowe,1,1,1
+russia,1,1,1
+s.e. hinton,1,1,1
+saint,1,1,1
+saints,1,1,1
+salieri,1,1,1
+salute to douglas sirk,1,1,1
+saturday night live,1,1,1
+savannah,1,1,1
+scenic,1,1,1
+science fiction,1,1,1
+scifi,1,1,1
+scifi masterpiece,1,1,1
+scotland,1,1,1
+scott turow,1,1,1
+sean connery,1,1,1
+secrets,1,1,1
+seen at the cinema,1,1,1
+self discovery,1,1,1
+seth macfarlane,1,1,1
+setting:space/space ship,1,1,1
+sex,1,1,1
+sexual humor,1,1,1
+sexy,1,1,1
+shangri-la,1,1,1
+shenanigans,1,1,1
+shia labeouf,1,1,1
+ships,1,1,1
+shipwreck,1,1,1
+short films,1,1,1
+short stories,1,1,1
+shrimp,1,1,1
+siam,1,1,1
+simon and garfunkel,1,1,1
+simon pegg,1,1,1
+simple,1,1,1
+sinbad,1,1,1
+singers,1,1,1
+singletons,1,1,1
+sisterhood,1,1,1
+sisters,1,1,1
+six-fingered man,1,1,1
+skiing,1,1,1
+slavery,1,1,1
+slim pickens,1,1,1
+slow,1,1,1
+slow action,1,1,1
+slow paced,1,1,1
+small time criminals,1,1,1
+small towns,1,1,1
+smart writing,1,1,1
+snl,1,1,1
+soccer,1,1,1
+societal criticism,1,1,1
+sofia coppola,1,1,1
+solitude,1,1,1
+somber,1,1,1
+something for everyone in this one... saw it without and plan on seeing it with kids!,1,1,1
+sophisticated,1,1,1
+south africa,1,1,1
+south park,1,1,1
+southern us,1,1,1
+space adventure,1,1,1
+space craft,1,1,1
+space epic,1,1,1
+space station,1,1,1
+spacecraft,1,1,1
+special effects,1,1,1
+spelling bee,1,1,1
+spiders,1,1,1
+spies,1,1,1
+splatter,1,1,1
+stage,1,1,1
+stand up,1,1,1
+stand-up comedy,1,1,1
+stapler,1,1,1
+start of a beautiful friendship,1,1,1
+statue,1,1,1
+stephen crane,1,1,1
+stiller,1,1,1
+stock market,1,1,1
+stone age,1,1,1
+stoner movie,1,1,1
+stones of summer,1,1,1
+stop looking at me swan,1,1,1
+stop using useless characters for filler,1,1,1
+storytelling,1,1,1
+stranded,1,1,1
+strange,1,1,1
+strangers on a train,1,1,1
+stupid,1,1,1
+stupid but funny,1,1,1
+stupid is as stupid does,1,1,1
+suburbia,1,1,1
+subway,1,1,1
+suicide,1,1,1
+sundance award winner,1,1,1
+superb soundtrack,1,1,1
+superficial plot,1,1,1
+superhero team,1,1,1
+superman,1,1,1
+surprise ending,1,1,1
+sustainability,1,1,1
+sword fight,1,1,1
+symbolic,1,1,1
+system holism,1,1,1
+teacher,1,1,1
+teachers,1,1,1
+tearjerking,1,1,1
+technology,1,1,1
+tedious,1,1,1
+teen movie,1,1,1
+teenage pregnancy,1,1,1
+teenagers,1,1,1
+televangelist,1,1,1
+tension,1,1,1
+tension building,1,1,1
+test tag,1,1,1
+thanksgiving,1,1,1
+thanos,1,1,1
+the catholic church is the most corrupt organization in history,1,1,1
+the entertainer,1,1,1
+the force,1,1,1
+they might be giants,1,1,1
+thor,1,1,1
+thought provoking,1,1,1
+threesome,1,1,1
+thrilling,1,1,1
+tilda swinton,1,1,1
+titanic,1,1,1
+tobacco,1,1,1
+toga,1,1,1
+tokyo,1,1,1
+tolstoy,1,1,1
+too many characters,1,1,1
+too much love interest,1,1,1
+toto,1,1,1
+tradition!,1,1,1
+tragedy,1,1,1
+transvestite,1,1,1
+travolta,1,1,1
+trey parker,1,1,1
+tricky,1,1,1
+truckers,1,1,1
+truman capote,1,1,1
+truth,1,1,1
+turkey,1,1,1
+twisted,1,1,1
+uma thurman,1,1,1
+ummarti2006,1,1,1
+uncomfortable,1,1,1
+undercover cop,1,1,1
+unexplained,1,1,1
+unintelligent,1,1,1
+unlikely hero,1,1,1
+unnecessary sequel,1,1,1
+unoriginal,1,1,1
+unpredictable,1,1,1
+unsettling,1,1,1
+unusual,1,1,1
+up series,1,1,1
+updated classics,1,1,1
+uplifting,1,1,1
+van gogh,1,1,1
+venice,1,1,1
+vertriloquism,1,1,1
+veterinarian,1,1,1
+video,1,1,1
+video game adaptation,1,1,1
+video games,1,1,1
+viggo mortensen,1,1,1
+villain nonexistent or not needed for good story,1,1,1
+virtual reality,1,1,1
+visual,1,1,1
+visually striking,1,1,1
+von bulow,1,1,1
+voyeurism,1,1,1
+vulgar,1,1,1
+wapendrama,1,1,1
+watergate,1,1,1
+way too long,1,1,1
+weak plot,1,1,1
+weather forecaster,1,1,1
+well done,1,1,1
+werewolf,1,1,1
+wesley snipes,1,1,1
+whales,1,1,1
+wine,1,1,1
+winona ryder,1,1,1
+wistful,1,1,1
+wolverine,1,1,1
+women,1,1,1
+wonderwoman,1,1,1
+woody harrelson,1,1,1
+workplace,1,1,1
+world war i,1,1,1
+wrongful imprisonment,1,1,1
+wry,1,1,1
+younger men,1,1,1
+zither,1,1,1
+zoe kazan,1,1,1
+zooey deschanel,1,1,1
