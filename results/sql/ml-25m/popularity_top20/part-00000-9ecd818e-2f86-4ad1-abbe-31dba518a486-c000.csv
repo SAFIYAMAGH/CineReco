@@ -1,0 +1,21 @@
+rang,movieId,title,nombre_notes,note_moyenne
+1,356,Forrest Gump (1994),81491,4.048
+2,318,"Shawshank Redemption, The (1994)",81482,4.4136
+3,296,Pulp Fiction (1994),79672,4.1889
+4,593,"Silence of the Lambs, The (1991)",74127,4.1513
+5,2571,"Matrix, The (1999)",72674,4.1541
+6,260,Star Wars: Episode IV - A New Hope (1977),68717,4.1202
+7,480,Jurassic Park (1993),64144,3.6792
+8,527,Schindler's List (1993),60411,4.2476
+9,110,Braveheart (1995),59184,4.0023
+10,2959,Fight Club (1999),58773,4.2283
+11,589,Terminator 2: Judgment Day (1991),57379,3.9464
+12,1196,Star Wars: Episode V - The Empire Strikes Back (1980),57361,4.1441
+13,1,Toy Story (1995),57309,3.8937
+14,4993,"Lord of the Rings: The Fellowship of the Ring, The (2001)",55736,4.0912
+15,50,"Usual Suspects, The (1995)",55366,4.2844
+16,1210,Star Wars: Episode VI - Return of the Jedi (1983),54917,3.9965
+17,1198,Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981),54675,4.1239
+18,2858,American Beauty (1999),53689,4.1073
+19,858,"Godfather, The (1972)",52498,4.3243
+20,5952,"Lord of the Rings: The Two Towers, The (2002)",51138,4.0681

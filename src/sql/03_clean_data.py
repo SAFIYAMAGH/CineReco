@@ -28,7 +28,7 @@ for name, schema in schemas.items():
         .option("header", True) \
         .option("enforceSchema", False) \
         .schema(schema) \
-        .csv(input_path + name + ".csv")
+        .option("escape", chr(34)).csv(input_path + name + ".csv")
 
 # NETTOYAGE DES FILMS
 
@@ -142,3 +142,4 @@ for name, df in clean_tables.items():
 print("\n===== NETTOYAGE TERMINE =====")
 
 spark.stop()
+

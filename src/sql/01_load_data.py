@@ -1,4 +1,4 @@
-
+﻿
 from pyspark.sql import SparkSession
 from pyspark.sql.types import (
     StructType,
@@ -20,7 +20,14 @@ spark = SparkSession.builder \
 
 spark.sparkContext.setLogLevel("ERROR")
 
-path = "/opt/cinereco/data/raw/ml-latest-small/"
+import sys
+
+dataset = sys.argv[1] if len(sys.argv) > 1 else "ml-latest-small"
+
+path = f"/opt/cinereco/data/raw/{dataset}/"
+
+print("Dataset selectionne :", dataset)
+print("Chemin des donnees :", path)
 
 # ==========================================
 # 2. DEFINITION DES SCHEMAS
@@ -61,7 +68,7 @@ def load_csv(filename, schema):
         .option("header", True) \
         .option("enforceSchema", False) \
         .schema(schema) \
-        .csv(path + filename)
+        .option("escape", chr(34)).csv(path + filename)
 
 
 ratings = load_csv("ratings.csv", ratings_schema)
@@ -108,3 +115,5 @@ spark.sql("SHOW TABLES").show()
 print("\n===== CHARGEMENT TERMINE =====")
 
 spark.stop()
+
+

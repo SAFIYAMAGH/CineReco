@@ -1,0 +1,9 @@
+ensemble,profil,nombre_notes,utilisateurs,films,pourcentage
+validation,Nouvel utilisateur et nouveau film,192114,17364,13423,5.1245
+validation,Nouveau film,65913,3074,8814,1.7582
+validation,Nouvel utilisateur,3125252,22512,19876,83.3636
+validation,Warm Start,365663,4000,16320,9.7538
+test,Nouvel utilisateur et nouveau film,572004,20349,29883,15.2475
+test,Nouveau film,109878,2557,15035,2.9289
+test,Nouvel utilisateur,2887435,21593,20159,76.9685
+test,Warm Start,182133,2687,15616,4.8550

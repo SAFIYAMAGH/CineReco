@@ -1,4 +1,4 @@
-
+﻿
 from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 import sys
@@ -37,7 +37,7 @@ for name, schema in schemas.items():
         .option("header", True) \
         .option("enforceSchema", False) \
         .schema(schema) \
-        .csv(path + name + ".csv")
+        .option("escape", chr(34)).csv(path + name + ".csv")
 
     tables[name] = df
 
@@ -226,3 +226,4 @@ spark.sql("""
 print("\n===== CONTROLE QUALITE TERMINE =====")
 
 spark.stop()
+

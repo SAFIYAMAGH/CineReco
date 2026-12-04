@@ -1,0 +1,51 @@
+movieId,title_clean,tagId,tag,relevance,rang
+1,Toy Story,1036,toys,0.99925,1
+1,Toy Story,244,computer animation,0.99875,2
+1,Toy Story,786,pixar animation,0.99575,3
+1,Toy Story,589,kids and family,0.98575,4
+1,Toy Story,64,animation,0.98425,5
+1,Toy Story,588,kids,0.98,6
+1,Toy Story,785,pixar,0.9645,7
+1,Toy Story,204,children,0.95975,8
+1,Toy Story,186,cartoon,0.95475,9
+1,Toy Story,63,animated,0.94725,10
+296,Pulp Fiction,510,hit men,0.99925,1
+296,Pulp Fiction,463,gratuitous violence,0.9905,2
+296,Pulp Fiction,289,dark humor,0.9845,3
+296,Pulp Fiction,634,masterpiece,0.9835,4
+296,Pulp Fiction,536,imdb top 250,0.98325,5
+296,Pulp Fiction,972,storytelling,0.982,6
+296,Pulp Fiction,981,stylish,0.9795,7
+296,Pulp Fiction,1085,violent,0.9775,8
+296,Pulp Fiction,714,non-linear,0.977,9
+296,Pulp Fiction,1009,tarantino,0.977,10
+318,"Shawshank Redemption, The",536,imdb top 250,0.98425,1
+318,"Shawshank Redemption, The",756,oscar (best picture),0.98075,2
+318,"Shawshank Redemption, The",806,powerful ending,0.9775,3
+318,"Shawshank Redemption, The",634,masterpiece,0.9735,4
+318,"Shawshank Redemption, The",813,prison,0.97225,5
+318,"Shawshank Redemption, The",365,excellent script,0.9695,6
+318,"Shawshank Redemption, The",465,great acting,0.9605,7
+318,"Shawshank Redemption, The",844,redemption,0.96,8
+318,"Shawshank Redemption, The",691,narrated,0.95525,9
+318,"Shawshank Redemption, The",446,good acting,0.95375,10
+2571,"Matrix, The",337,dystopic future,0.99575,1
+2571,"Matrix, The",890,scifi,0.99275,2
+2571,"Matrix, The",280,cyberpunk,0.9915,3
+2571,"Matrix, The",886,sci fi,0.9885,4
+2571,"Matrix, The",889,science fiction,0.9875,5
+2571,"Matrix, The",288,dark hero,0.98625,6
+2571,"Matrix, The",951,special effects,0.98275,7
+2571,"Matrix, The",1012,technology,0.982,8
+2571,"Matrix, The",420,futuristic,0.9815,9
+2571,"Matrix, The",1090,visual,0.9815,10
+79132,Inception,326,dreams,0.99525,1
+79132,Inception,240,complex,0.98725,2
+79132,Inception,242,complicated,0.98725,3
+79132,Inception,192,cerebral,0.983,4
+79132,Inception,1091,visually appealing,0.97425,5
+79132,Inception,550,intellectual,0.96875,6
+79132,Inception,535,imagination,0.96775,7
+79132,Inception,1092,visually stunning,0.96575,8
+79132,Inception,742,original,0.96125,9
+79132,Inception,972,storytelling,0.95825,10
