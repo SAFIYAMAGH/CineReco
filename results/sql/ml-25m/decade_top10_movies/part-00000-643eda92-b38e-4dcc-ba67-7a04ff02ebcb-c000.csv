@@ -1,0 +1,109 @@
+decade,movieId,title_clean,release_year,nombre_notes,note_moyenne,ecart_type,rang,rang_note
+1900,32898,"Trip to the Moon, A (Voyage dans la lune, Le)",1902,723,3.7469,0.9391,1,1
+1900,49389,The Great Train Robbery,1903,140,3.3214,0.9785,2,2
+1910,8511,"Immigrant, The",1917,160,3.6563,1.0943,1,1
+1910,7243,Intolerance: Love's Struggle Throughout the Ages,1916,236,3.6208,1.1494,2,2
+1910,3309,"Dog's Life, A",1918,183,3.6175,1.0368,3,3
+1910,6988,Broken Blossoms or The Yellow Man and the Girl,1919,175,3.5286,1.025,4,4
+1910,3132,Daddy Long Legs,1919,145,3.4414,1.0026,5,5
+1910,7065,"Birth of a Nation, The",1915,420,3.106,1.2696,6,6
+1920,3022,"General, The",1926,2477,4.1015,0.9885,1,1
+1920,3629,"Gold Rush, The",1925,2358,4.0458,0.9101,2,2
+1920,6433,"Man with the Movie Camera, The (Chelovek s kino-apparatom)",1929,637,4.0118,0.9281,3,3
+1920,6985,"Passion of Joan of Arc, The (Passion de Jeanne d'Arc, La)",1928,1017,3.9966,1.0642,4,4
+1920,2010,Metropolis,1927,6054,3.9765,0.9295,5,5
+1920,8125,Sunrise: A Song of Two Humans,1927,631,3.9707,1.0275,6,6
+1920,3310,"Kid, The",1921,1367,3.9517,0.9051,7,7
+1920,25750,Sherlock Jr.,1924,595,3.9227,0.9983,8,8
+1920,8235,Safety Last!,1923,452,3.9226,0.9245,9,9
+1920,6987,"Cabinet of Dr. Caligari, The (Cabinet des Dr. Caligari., Das)",1920,1732,3.9073,0.8965,10,10
+1930,1260,M,1931,4636,4.1607,0.8892,1,1
+1930,950,"Thin Man, The",1934,3318,4.1533,0.8193,2,2
+1930,905,It Happened One Night,1934,4313,4.1304,0.8388,3,3
+1930,3134,Grand Illusion (La grande illusion),1937,1653,4.1264,1.0182,4,4
+1930,3307,City Lights,1931,3170,4.1106,0.9877,5,5
+1930,3462,Modern Times,1936,4872,4.0911,0.9155,6,6
+1930,1256,Duck Soup,1933,5556,4.0837,0.9453,7,7
+1930,2208,"Lady Vanishes, The",1938,2263,4.0572,0.779,8,8
+1930,945,Top Hat,1935,2029,4.0409,0.8869,9,9
+1930,947,My Man Godfrey,1936,1794,4.022,0.8551,10,10
+1940,912,Casablanca,1942,26890,4.2066,0.8986,1,1
+1940,1212,"Third Man, The",1949,7194,4.2015,0.8578,2,2
+1940,3435,Double Indemnity,1944,5404,4.194,0.8274,3,3
+1940,930,Notorious,1946,5062,4.1612,0.7971,4,4
+1940,1284,"Big Sleep, The",1946,5720,4.16,0.8238,5,5
+1940,913,"Maltese Falcon, The",1941,12257,4.1541,0.8336,6,6
+1940,898,"Philadelphia Story, The",1940,6499,4.1377,0.8963,7,7
+1940,2920,Children of Paradise (Les enfants du paradis),1945,1033,4.1278,1.0812,8,8
+1940,1254,"Treasure of the Sierra Madre, The",1948,5360,4.1233,0.823,9,9
+1940,3089,Bicycle Thieves (a.k.a. The Bicycle Thief) (a.k.a. The Bicycle Thieves) (Ladri di biciclette),1948,3885,4.1151,0.9144,10,10
+1950,2019,Seven Samurai (Shichinin no samurai),1954,13367,4.2548,0.8634,1,1
+1950,1203,12 Angry Men,1957,16569,4.243,0.7876,2,2
+1950,904,Rear Window,1954,20162,4.2379,0.7767,3,3
+1950,922,Sunset Blvd. (a.k.a. Sunset Boulevard),1950,7368,4.2065,0.8729,4,4
+1950,1178,Paths of Glory,1957,4254,4.1993,0.8369,5,5
+1950,908,North by Northwest,1959,16850,4.1966,0.7796,6,6
+1950,175981,Twelve Angry Men,1954,101,4.1931,0.6674,7,7
+1950,926,All About Eve,1950,5068,4.1697,0.8761,8,8
+1950,179173,Rabbit of Seville,1950,104,4.1683,0.9598,9,9
+1950,1248,Touch of Evil,1958,4823,4.1412,0.8668,10,10
+1960,750,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,26714,4.2158,0.8837,1,1
+1960,3030,Yojimbo,1961,3996,4.1792,0.8582,2,2
+1960,26082,Harakiri (Seppuku),1962,714,4.1555,1.0315,3,3
+1960,1207,To Kill a Mockingbird,1962,15986,4.1464,0.8567,4,4
+1960,7926,High and Low (Tengoku to jigoku),1963,786,4.1419,0.8942,5,5
+1960,127052,Operation 'Y' & Other Shurik's Adventures,1965,457,4.1368,0.9842,6,6
+1960,1204,Lawrence of Arabia,1962,13173,4.136,0.9287,7,7
+1960,1201,"Good, the Bad and the Ugly, The (Buono, il brutto, il cattivo, Il)",1966,18162,4.1293,0.8406,8,8
+1960,1209,Once Upon a Time in the West (C'era una volta il West),1968,5607,4.1075,0.9077,9,9
+1960,2905,Sanjuro (Tsubaki Sanjûrô),1962,1410,4.105,0.9054,10,10
+1970,858,"Godfather, The",1972,52498,4.3243,0.873,1,1
+1970,1221,"Godfather: Part II, The",1974,34188,4.2618,0.8799,2,2
+1970,1193,One Flew Over the Cuckoo's Nest,1975,36058,4.2187,0.7905,3,3
+1970,1252,Chinatown,1974,16929,4.1586,0.8364,4,4
+1970,147330,Sherlock Holmes and Dr. Watson: Acquaintance,1979,168,4.1518,1.0041,5,5
+1970,1136,Monty Python and the Holy Grail,1975,37723,4.1477,0.8982,6,6
+1970,1234,"Sting, The",1973,15675,4.1424,0.7877,7,7
+1970,141818,Ordinary Miracle,1978,121,4.1322,0.9616,8,8
+1970,147328,The Adventures of Sherlock Holmes and Dr. Watson: Bloody Signature,1979,159,4.1289,0.9797,9,9
+1970,146327,Can't Change the Meeting Place,1979,139,4.1223,0.9979,10,10
+1980,198185,Twin Peaks,1989,288,4.2674,0.9022,1,1
+1980,172577,Last Year's Snow Was Falling,1983,165,4.2,1.0057,2,2
+1980,170777,There Once Was a Dog,1982,322,4.1786,1.1054,3,3
+1980,5971,My Neighbor Totoro (Tonari no Totoro),1988,9340,4.1525,0.8697,4,4
+1980,1196,Star Wars: Episode V - The Empire Strikes Back,1980,57361,4.1441,0.9435,5,5
+1980,1217,Ran,1985,5220,4.142,0.8763,6,6
+1980,26587,"Decalogue, The (Dekalog)",1989,523,4.1377,1.0242,7,7
+1980,1172,Cinema Paradiso (Nuovo cinema Paradiso),1989,9456,4.1311,0.9059,8,8
+1980,1197,"Princess Bride, The",1987,37863,4.1291,0.9134,9,9
+1980,1233,"Boot, Das (Boat, The)",1981,13573,4.1271,0.8711,10,10
+1990,318,"Shawshank Redemption, The",1994,81482,4.4136,0.7604,1,1
+1990,50,"Usual Suspects, The",1995,55366,4.2844,0.7881,2,2
+1990,527,Schindler's List,1993,60411,4.2476,0.8747,3,3
+1990,2959,Fight Club,1999,58773,4.2283,0.8703,4,4
+1990,296,Pulp Fiction,1994,79672,4.1889,0.9588,5,5
+1990,1213,Goodfellas,1990,32663,4.1805,0.8056,6,6
+1990,2324,Life Is Beautiful (La Vita è bella),1997,23976,4.1543,0.9359,7,7
+1990,2571,"Matrix, The",1999,72674,4.1541,0.9129,8,8
+1990,593,"Silence of the Lambs, The",1991,74127,4.1513,0.8619,9,9
+1990,2329,American History X,1998,31157,4.14,0.7637,10,10
+2000,159817,Planet Earth,2006,1747,4.4648,0.7251,1,1
+2000,170705,Band of Brothers,2001,1356,4.3986,0.7685,2,2
+2000,142115,The Blue Planet,2001,564,4.2482,0.9237,3,3
+2000,159819,Life,2009,229,4.2358,0.8431,4,4
+2000,5618,Spirited Away (Sen to Chihiro no kamikakushi),2001,22719,4.2123,0.904,5,5
+2000,44555,"Lives of Others, The (Das leben der Anderen)",2006,9177,4.2004,0.7823,6,6
+2000,6016,City of God (Cidade de Deus),2002,19894,4.1816,0.8434,7,7
+2000,58559,"Dark Knight, The",2008,41519,4.1665,0.8932,8,8
+2000,4226,Memento,2000,41195,4.15,0.801,9,9
+2000,135456,Ghost in the Shell: Stand Alone Complex - The Laughing Man,2005,212,4.1297,0.836,10,10
+2010,171011,Planet Earth II,2016,1124,4.4831,0.7881,1,1
+2010,179135,Blue Planet II,2017,659,4.2898,0.9455,2,2
+2010,163809,Over the Garden Wall,2013,546,4.2582,0.9003,3,3
+2010,166024,Whiplash,2013,1030,4.2102,0.7955,4,4
+2010,202439,Parasite,2019,496,4.2097,0.7428,5,5
+2010,100044,Human Planet,2011,326,4.1871,0.8617,6,6
+2010,79132,Inception,2010,38895,4.1555,0.8456,7,7
+2010,169906,The Night Of,2016,467,4.1413,0.7089,8,8
+2010,160718,Piper,2016,1234,4.1402,0.9225,9,9
+2010,157373,It's Such a Beautiful Day,2011,129,4.1395,0.9255,10,10

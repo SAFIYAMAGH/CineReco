@@ -1,0 +1,20 @@
+genre,movieId,title_clean,release_year,nombre_notes,note_moyenne
+Action,168252,Logan,2017,25,4.28
+Adventure,1204,Lawrence of Arabia,1962,45,4.3
+Animation,5618,Spirited Away (Sen to Chihiro no kamikakushi),2001,87,4.1552
+Children,78499,Toy Story 3,2010,55,4.1091
+Comedy,898,"Philadelphia Story, The",1940,29,4.3103
+Crime,318,"Shawshank Redemption, The",1994,317,4.429
+Documentary,246,Hoop Dreams,1994,29,4.2931
+Drama,1104,"Streetcar Named Desire, A",1951,20,4.475
+Fantasy,1197,"Princess Bride, The",1987,142,4.2324
+Film-Noir,922,Sunset Blvd. (a.k.a. Sunset Boulevard),1950,27,4.3333
+Horror,2160,Rosemary's Baby,1968,32,4.1719
+IMAX,58559,"Dark Knight, The",2008,149,4.2383
+Musical,899,Singin' in the Rain,1952,47,4.0745
+Mystery,904,Rear Window,1954,84,4.2619
+Romance,922,Sunset Blvd. (a.k.a. Sunset Boulevard),1950,27,4.3333
+Sci-Fi,168252,Logan,2017,25,4.28
+Thriller,2959,Fight Club,1999,218,4.2729
+War,1204,Lawrence of Arabia,1962,45,4.3
+Western,3681,For a Few Dollars More (Per qualche dollaro in più),1965,33,4.1515

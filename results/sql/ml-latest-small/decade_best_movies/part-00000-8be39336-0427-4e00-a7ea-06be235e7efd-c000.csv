@@ -1,0 +1,11 @@
+decade,movieId,title_clean,release_year,nombre_notes,note_moyenne
+1920,2010,Metropolis,1927,21,3.8571
+1930,919,"Wizard of Oz, The",1939,92,3.8804
+1940,898,"Philadelphia Story, The",1940,29,4.3103
+1950,1104,"Streetcar Named Desire, A",1951,20,4.475
+1960,1204,Lawrence of Arabia,1962,45,4.3
+1970,858,"Godfather, The",1972,192,4.2891
+1980,1197,"Princess Bride, The",1987,142,4.2324
+1990,318,"Shawshank Redemption, The",1994,317,4.429
+2000,48516,"Departed, The",2006,107,4.2523
+2010,168252,Logan,2017,25,4.28

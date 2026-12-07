@@ -1,0 +1,21 @@
+movieId,title_clean,release_year,nombre_tags,tags_distincts,utilisateurs
+260,Star Wars: Episode IV - A New Hope,1977,6180,707,2177
+296,Pulp Fiction,1994,4767,500,944
+79132,Inception,2010,4767,211,622
+109487,Interstellar,2014,3616,226,482
+2959,Fight Club,1999,3612,249,645
+318,"Shawshank Redemption, The",1994,3597,384,743
+2571,"Matrix, The",1999,3573,282,597
+356,Forrest Gump,1994,2701,523,679
+4226,Memento,2000,2601,174,487
+7361,Eternal Sunshine of the Spotless Mind,2004,2533,188,465
+593,"Silence of the Lambs, The",1991,2482,270,539
+4878,Donnie Darko,2001,2417,172,443
+4973,"Amelie (Fabuleux destin d'Amélie Poulain, Le)",2001,2226,189,405
+48780,"Prestige, The",2006,2126,179,333
+115713,Ex Machina,2015,2115,147,316
+72998,Avatar,2009,2105,251,351
+541,Blade Runner,1982,2081,215,359
+58559,"Dark Knight, The",2008,1956,192,380
+47,Seven (a.k.a. Se7en),1995,1947,151,395
+2858,American Beauty,1999,1904,178,397

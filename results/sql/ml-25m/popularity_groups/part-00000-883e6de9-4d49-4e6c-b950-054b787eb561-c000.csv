@@ -1,0 +1,7 @@
+categorie_id,categorie,nombre_films,total_notes,pourcentage_films,pourcentage_notes
+1,0 note,3376,0,5.41,0.00
+2,1-5 notes,28840,66790,46.20,0.27
+3,6-10 notes,6850,52452,10.97,0.21
+4,11-50 notes,10270,240375,16.45,0.96
+5,51-100 notes,2796,200598,4.48,0.80
+6,Plus de 100 notes,10291,24439880,16.49,97.76

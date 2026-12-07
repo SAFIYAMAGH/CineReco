@@ -1,0 +1,20 @@
+genre,movieId,title_clean,release_year,nombre_notes,note_moyenne
+Action,170705,Band of Brothers,2001,1356,4.3986
+Adventure,163809,Over the Garden Wall,2013,546,4.2582
+Animation,163809,Over the Garden Wall,2013,546,4.2582
+Children,172577,Last Year's Snow Was Falling,1983,165,4.2
+Comedy,750,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,26714,4.2158
+Crime,318,"Shawshank Redemption, The",1994,81482,4.4136
+Documentary,171011,Planet Earth II,2016,1124,4.4831
+Drama,318,"Shawshank Redemption, The",1994,81482,4.4136
+Fantasy,5618,Spirited Away (Sen to Chihiro no kamikakushi),2001,22719,4.2123
+Film-Noir,922,Sunset Blvd. (a.k.a. Sunset Boulevard),1950,7368,4.2065
+Horror,593,"Silence of the Lambs, The",1991,74127,4.1513
+IMAX,58559,"Dark Knight, The",2008,41519,4.1665
+Musical,2859,Stop Making Sense,1984,2186,4.1009
+Mystery,50,"Usual Suspects, The",1995,55366,4.2844
+Romance,912,Casablanca,1942,26890,4.2066
+Sci-Fi,79132,Inception,2010,38895,4.1555
+Thriller,50,"Usual Suspects, The",1995,55366,4.2844
+War,170705,Band of Brothers,2001,1356,4.3986
+Western,1201,"Good, the Bad and the Ugly, The (Buono, il brutto, il cattivo, Il)",1966,18162,4.1293

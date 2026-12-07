@@ -1,0 +1,13 @@
+decade,movieId,title_clean,release_year,nombre_notes,note_moyenne
+1900,32898,"Trip to the Moon, A (Voyage dans la lune, Le)",1902,723,3.7469
+1910,8511,"Immigrant, The",1917,160,3.6563
+1920,3022,"General, The",1926,2477,4.1015
+1930,1260,M,1931,4636,4.1607
+1940,912,Casablanca,1942,26890,4.2066
+1950,2019,Seven Samurai (Shichinin no samurai),1954,13367,4.2548
+1960,750,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,26714,4.2158
+1970,858,"Godfather, The",1972,52498,4.3243
+1980,198185,Twin Peaks,1989,288,4.2674
+1990,318,"Shawshank Redemption, The",1994,81482,4.4136
+2000,159817,Planet Earth,2006,1747,4.4648
+2010,171011,Planet Earth II,2016,1124,4.4831

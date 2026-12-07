@@ -1,0 +1,96 @@
+genre,tag_normalise,occurrences,nombre_films,rang
+Action,action,6038,766,1
+Action,sci-fi,5458,266,2
+Action,superhero,2785,192,3
+Action,dystopia,2520,179,4
+Action,visually appealing,1898,94,5
+Adventure,sci-fi,3826,161,1
+Adventure,action,2948,316,2
+Adventure,adventure,2821,347,3
+Adventure,fantasy,2558,240,4
+Adventure,superhero,1854,105,5
+Animation,animation,2942,558,1
+Animation,anime,1536,279,2
+Animation,disney,1303,128,3
+Animation,pixar,1289,62,4
+Animation,funny,795,138,5
+Children,animation,1979,294,1
+Children,disney,1367,191,2
+Children,pixar,1210,52,3
+Children,funny,809,161,4
+Children,family,794,221,5
+Comedy,comedy,5784,1402,1
+Comedy,funny,4338,908,2
+Comedy,dark comedy,2973,351,3
+Comedy,quirky,2904,330,4
+Comedy,romance,1966,537,5
+Crime,dark comedy,1813,98,1
+Crime,crime,1803,450,2
+Crime,twist ending,1764,79,3
+Crime,action,1604,218,4
+Crime,atmospheric,1544,108,5
+Documentary,documentary,1252,672,1
+Documentary,woman director,707,701,2
+Documentary,politics,377,189,3
+Documentary,biography,208,164,4
+Documentary,history,207,136,5
+Drama,atmospheric,4578,406,1
+Drama,surreal,3627,312,2
+Drama,based on a book,3207,914,3
+Drama,twist ending,3074,151,4
+Drama,drama,2733,1067,5
+Fantasy,fantasy,2763,336,1
+Fantasy,surreal,1835,148,2
+Fantasy,magic,1431,233,3
+Fantasy,adventure,1360,156,4
+Fantasy,animation,1124,150,5
+Film-Noir,film noir,609,209,1
+Film-Noir,atmospheric,518,30,2
+Film-Noir,noir thriller,359,22,3
+Film-Noir,surreal,274,8,4
+Film-Noir,stylized,266,15,5
+Horror,horror,2568,589,1
+Horror,zombies,1310,177,2
+Horror,atmospheric,1309,163,3
+Horror,serial killer,1059,310,4
+Horror,suspense,936,187,5
+IMAX,sci-fi,1539,43,1
+IMAX,action,1055,75,2
+IMAX,visually appealing,1050,32,3
+IMAX,superhero,797,19,4
+IMAX,thought-provoking,720,9,5
+Musical,musical,1707,529,1
+Musical,disney,712,53,2
+Musical,animation,544,56,3
+Musical,music,490,155,4
+Musical,classic,371,62,5
+Mystery,twist ending,2867,94,1
+Mystery,atmospheric,1604,114,2
+Mystery,mystery,1557,253,3
+Mystery,surreal,1439,90,4
+Mystery,mindfuck,1327,56,5
+Romance,romance,3361,779,1
+Romance,comedy,1615,340,2
+Romance,quirky,1455,124,3
+Romance,surreal,1270,77,4
+Romance,bittersweet,1226,98,5
+Sci-Fi,sci-fi,8634,501,1
+Sci-Fi,dystopia,4008,303,2
+Sci-Fi,space,2888,206,3
+Sci-Fi,aliens,2794,291,4
+Sci-Fi,action,2703,253,5
+Thriller,sci-fi,3670,200,1
+Thriller,twist ending,3623,177,2
+Thriller,action,3452,411,3
+Thriller,atmospheric,3090,218,4
+Thriller,thriller,2600,547,5
+War,world war ii,1868,410,1
+War,war,1306,305,2
+War,history,650,114,3
+War,historical,539,65,4
+War,nazis,391,66,5
+Western,western,645,147,1
+Western,spaghetti western,400,168,2
+Western,bd-r,231,229,3
+Western,clint eastwood,209,14,4
+Western,quentin tarantino,207,2,5

@@ -34,3 +34,18 @@ checkpoints/
 
 # Logs
 *.log
+
+# Spark generated technical files
+*.crc
+_SUCCESS
+
+# MovieLens 25M - Detailed results kept locally
+results/sql/ml-25m/user_bias_details/
+results/sql/ml-25m/user_top_indulgent/
+results/sql/ml-25m/user_top_severe/
+results/sql/ml-25m/tag_user_activity/
+results/sql/ml-25m/popularity_long_tail/
+results/sql/ml-25m/tag_movie_details/
+results/sql/ml-25m/tag_frequency/
+results/sql/ml-25m/genre_movie_ranking/
+results/sql/ml-25m/decade_movie_ranking/

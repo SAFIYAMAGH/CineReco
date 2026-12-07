@@ -1,0 +1,21 @@
+genre,nombre_films,pourcentage_catalogue
+Drama,4361,44.76
+Comedy,3756,38.55
+Thriller,1894,19.44
+Action,1828,18.76
+Romance,1596,16.38
+Adventure,1263,12.96
+Crime,1199,12.31
+Sci-Fi,980,10.06
+Horror,978,10.04
+Fantasy,779,8.00
+Children,664,6.82
+Animation,611,6.27
+Mystery,573,5.88
+Documentary,440,4.52
+War,382,3.92
+Musical,334,3.43
+Western,167,1.71
+IMAX,158,1.62
+Film-Noir,87,0.89
+(no genres listed),34,0.35
