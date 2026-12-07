@@ -50,7 +50,7 @@ après validation collective.
 ## 4. Architecture fonctionnelle cible
 
 ```mermaid
-code README.mdflowchart TD
+flowchart TD
     A[MovieLens CSV] --> B[SparkSQL]
     B --> C[Controle qualite et nettoyage]
     C --> D[Tables Parquet]
@@ -990,3 +990,4 @@ dans les fichiers README.txt distribués par GroupLens.
 CinéReco — Projet académique Big Data
 
 Apache Spark | SparkSQL | SparkML | GraphX | Spark Streaming
+
